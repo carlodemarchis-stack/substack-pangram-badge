@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Substack Pangram AI Badge</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 40px 20px 80px;
+    color: #1a1a1a; background: #fff;
+  }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 2em 0 .4em; }
+  .updated { color: #777; font-size: .9rem; margin: 0 0 1.5em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: .95rem; }
+  th, td { border: 1px solid rgba(0,0,0,.15); padding: 8px 10px; text-align: left; }
+  th { background: rgba(0,0,0,.04); }
+  code { background: rgba(0,0,0,.06); padding: .1em .35em; border-radius: 4px; font-size: .9em; }
+  a { color: #c2410c; }
+  .lead { font-size: 1.05rem; }
+  strong { font-weight: 650; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #16181c; }
+    th, td { border-color: rgba(255,255,255,.15); }
+    th { background: rgba(255,255,255,.06); }
+    code { background: rgba(255,255,255,.1); }
+    .updated { color: #9aa0a6; }
+    a { color: #f59e6b; }
+  }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy — Substack Pangram AI Badge</h1>
+  <p class="updated">Last updated: 28 July 2026</p>
+
+  <p class="lead">Substack Pangram AI Badge (“the extension”) is a browser extension
+  that displays Substack’s existing Pangram AI-detection result on Substack post and
+  note pages.</p>
+
+  <h2>The short version</h2>
+  <p><strong>The extension collects no data, stores no data, and sends no data to the
+  developer or any third party.</strong> There are no analytics, no tracking, no
+  accounts, and no external servers operated by the developer.</p>
+
+  <h2>What the extension does</h2>
+  <p>When you view a post or note on <code>substack.com</code> (or a
+  <code>*.substack.com</code> publication), the extension:</p>
+  <ol>
+    <li>Reads the post/note id already present on the page (from the URL or from the
+    data Substack itself embeds in the page).</li>
+    <li>Makes a request to <strong>Substack’s own API</strong> on the same domain
+    (<code>/api/v1/pangram/detection/&lt;id&gt;</code>) — the identical request
+    Substack’s website makes when you use its built-in “Check for AI” menu item.</li>
+    <li>Displays the returned result (a human / AI-assisted / AI percentage, or a
+    status message) in a small on-page badge.</li>
+  </ol>
+  <p>This request goes <strong>only to Substack</strong>, over your existing
+  logged-in session, and happens entirely within your browser. The developer never
+  receives it and never sees any of your data.</p>
+
+  <h2>Data collection</h2>
+  <table>
+    <tr><th>Category</th><th>Collected?</th></tr>
+    <tr><td>Personally identifiable information</td><td>No</td></tr>
+    <tr><td>Health information</td><td>No</td></tr>
+    <tr><td>Financial information</td><td>No</td></tr>
+    <tr><td>Authentication information</td><td>No</td></tr>
+    <tr><td>Personal communications</td><td>No</td></tr>
+    <tr><td>Location</td><td>No</td></tr>
+    <tr><td>Web history / browsing activity</td><td>No</td></tr>
+    <tr><td>User activity (clicks, keystrokes)</td><td>No</td></tr>
+    <tr><td>Website content</td><td>No (read locally to find the post id; never transmitted anywhere)</td></tr>
+  </table>
+  <p>The extension does not use <code>chrome.storage</code> and keeps no state
+  between page loads.</p>
+
+  <h2>Permissions</h2>
+  <p><strong>Host access to <code>substack.com</code> and <code>*.substack.com</code></strong>
+  — required to run on Substack pages and to call Substack’s detection API on the
+  same origin. The extension requests access to no other websites.</p>
+
+  <h2>Third parties</h2>
+  <p>The extension sends data to no third parties. Its only network activity is the
+  same-origin call to Substack described above. The Pangram analysis itself is
+  performed by Substack and its provider, Pangram Labs, as part of Substack’s own
+  product — the extension merely surfaces a result Substack already computes.</p>
+
+  <h2>Changes</h2>
+  <p>Any changes to this policy will be reflected in the “Last updated” date above.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:carlodemarchis@gmail.com">carlodemarchis@gmail.com</a></p>
+</body>
+</html>
